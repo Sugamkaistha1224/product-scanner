@@ -1,0 +1,8 @@
+{
+  "name": "Smart Product Safety Scanner",
+  "description": "AI-powered product analysis, safety checker, and smart buying assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
